@@ -1,8 +1,21 @@
 # CopyPlot
+科研图片一比一复刻，只需一张截图，即可得到代码+数据，让你也能画出Nature级的精美科研图片！
+
 
 CopyPlot is a Codex skill for reverse-engineering scientific figure images into editable, reproducible plotting projects.
-
 给它一张论文中的科研图，CopyPlot 会识别图形类型与视觉参数，生成近似示例数据、Excel 工作簿、可运行的 Python 绘图代码，并通过渲染差异进行迭代检查。
+
+## 效果示例
+### 目标图片：
+*Integrated global assessment of the natural forest carbon potential. Nature 624, 92–101 (2023). https://doi.org/10.1038/s41586-023-06723-z*
+<img width="1015" height="1048" alt="image" src="https://github.com/user-attachments/assets/cd83fb0e-8c0e-4ba3-b80f-160b5c0de5b4" />
+
+### 提取数据：
+<img width="1780" height="503" alt="image" src="https://github.com/user-attachments/assets/f54e15bc-e909-4e37-a877-95dfa571ebfd" />
+
+### 复刻结果：
+<img width="1015" height="1048" alt="recreated_plot" src="https://github.com/user-attachments/assets/098c7349-9b8b-4acf-99dd-566c103b1cda" />
+注：复刻数据不代表原论文数据，仅为重现绘图风格。
 
 
 ## Features
@@ -46,6 +59,8 @@ Use $copyplot to analyze and recreate this scientific figure with runnable Pytho
 ```text
 使用 $copyplot 分析并复刻这张科研图，生成 Python 代码和 Excel 示例数据。
 ```
+<img width="1221" height="1119" alt="image" src="https://github.com/user-attachments/assets/da939732-fef5-4852-ac13-7b67ce320042" />
+
 
 ## Output
 
