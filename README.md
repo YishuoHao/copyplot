@@ -1,10 +1,5 @@
 # CopyPlot
 科研图片一比一复刻，只需一张截图，即可得到代码+数据，让你也能画出Nature级的精美科研图片！
-
-
-CopyPlot is a Codex skill for reverse-engineering scientific figure images into editable, reproducible plotting projects.
-给它一张论文中的科研图，CopyPlot 会识别图形类型与视觉参数，生成近似示例数据、Excel 工作簿、可运行的 Python 绘图代码，并通过渲染差异进行迭代检查。
-
 ## 效果示例
 ### 目标图片：
 *Integrated global assessment of the natural forest carbon potential. Nature 624, 92–101 (2023). https://doi.org/10.1038/s41586-023-06723-z*
